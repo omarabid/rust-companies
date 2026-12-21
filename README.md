@@ -86,6 +86,7 @@ Inspired by [Elixir's][elixir-companies] and [Elm's][elm-companies] lists.
 * [npm](http://www.npmjs.com)
   ([GitHub](https://github.com/npm)) - Replacing C and rewriting performance-critical bottlenecks in the registry service architecture.
 * [OneSignal](https://onesignal.com)([1](https://onesignal.com/blog/rust-at-onesignal)) - High volume, cross platform push notification delivery.
+* [ops0](https://ops0.com) ([GitHub](https://github.com/ops0-ai)) - Builds oxid, an open-source infrastructure as code engine written in Rust that runs Terraform and OpenTofu configurations.
 * [Sandstorm](https://sandstorm.io)([1](https://sandstorm.io/news/2016-08-09-collections-app)) - The backend of our Collections app is written in Rust.
 * [Sentry](https://sentry.io)([1](https://blog.sentry.io/2016/10/19/fixing-python-performance-with-rust.html)) - JavaScript, Java and iOS event processing and the command-line client for the Sentry API.
 * [slowtec](http://www.slowtec.de) - Our robust & reliable automation systems are entirely written in Rust.
